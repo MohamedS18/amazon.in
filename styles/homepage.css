@@ -1,7 +1,17 @@
 body {
   margin: 0;
-  margin-top: 58px;
   font-family: Roboto, Arial;
+}
+
+.educational-disclaimer {
+  padding: 14px 20px;
+  background-color: #fff3cd;
+  border-bottom: 2px solid #d39e00;
+  color: #332701;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.5;
+  text-align: center;
 }
 
 nav {
@@ -9,10 +19,11 @@ nav {
   display: flex;
   justify-content: space-between;
   padding: 9px;
-  position: fixed;
+  position: sticky;
   align-items: center;
   height: 40px;
   top: 0;
+  z-index: 1;
   left: 0;
   right: 0;
 }
